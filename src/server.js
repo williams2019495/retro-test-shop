@@ -19,9 +19,9 @@ app.use("/orders", orders);
 app.use("/checkout", checkout);
 app.use("/admin", admin);
 app.use("/reviews", reviews);
-app.use("C:/Program Files/Git/stock", stock);
-app.use("C:/Program Files/Git/invoices", invoices);
-app.use("C:/Program Files/Git/auth", auth);
+app.use("/stock", stock);
+app.use("/invoices", invoices);
+app.use("/auth", auth);
 
 const port = Number(process.env.PORT ?? 3000);
 app.listen(port, () => console.log(`shop listening on ${port}`));
