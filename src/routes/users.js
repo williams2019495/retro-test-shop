@@ -6,7 +6,7 @@ export const users = Router();
 // Search customers by name for the support dashboard.
 users.get("/search", async (req, res) => {
   const name = req.query.name ?? "";
-  const rows = await query(`SELECT id, name, email FROM users WHERE name ILIKE '%${name}%' ORDER BY name LIMIT 50`);
+  const rows = await query("SELECT id, name, email FROM users WHERE name ILIKE $1 ORDER BY name LIMIT 50", [`%${name}%`]);
   res.json(rows);
 });
 
