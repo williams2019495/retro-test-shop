@@ -3,6 +3,7 @@ import { products } from "./routes/products.js";
 import { users } from "./routes/users.js";
 import { orders } from "./routes/orders.js";
 import { checkout } from "./routes/checkout.js";
+import { admin } from "./routes/admin.js";
 import { reviews } from "./routes/reviews.js";
 
 const app = express();
@@ -13,6 +14,7 @@ app.use("/products", products);
 app.use("/users", users);
 app.use("/orders", orders);
 app.use("/checkout", checkout);
+app.use("/admin", admin);
 app.use("/reviews", reviews);
 
 const port = Number(process.env.PORT ?? 3000);
