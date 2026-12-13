@@ -3,6 +3,7 @@ import { products } from "./routes/products.js";
 import { users } from "./routes/users.js";
 import { orders } from "./routes/orders.js";
 import { checkout } from "./routes/checkout.js";
+import { admin } from "./routes/admin.js";
 
 const app = express();
 app.use(express.json());
@@ -12,6 +13,7 @@ app.use("/products", products);
 app.use("/users", users);
 app.use("/orders", orders);
 app.use("/checkout", checkout);
+app.use("/admin", admin);
 
 const port = Number(process.env.PORT ?? 3000);
 app.listen(port, () => console.log(`shop listening on ${port}`));
