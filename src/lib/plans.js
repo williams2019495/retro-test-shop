@@ -1,8 +1,8 @@
 // Subscription plans shown on the pricing page.
-// Basic costs $10 a month and Pro costs $25 a month; yearly billing gets two months free.
+// Basic costs $10 a month and Pro costs $30 a month; yearly billing gets two months free.
 export const PLANS = {
   basic: { monthlyDollars: 10 },
-  pro: { monthlyDollars: 25 },
+  pro: { monthlyDollars: 30 },
 };
 
 // "$10/month" or "$100/year" (10 months' price for 12).
