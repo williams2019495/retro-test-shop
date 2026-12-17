@@ -9,6 +9,7 @@ import { stock } from "./routes/stock.js";
 import { invoices } from "./routes/invoices.js";
 import { auth } from "./routes/auth.js";
 import { coupons } from "./routes/coupons.js";
+import { exports } from "./routes/exports.js";
 import { wishlist } from "./routes/wishlist.js";
 import { giftcards } from "./routes/giftcards.js";
 
@@ -26,6 +27,7 @@ app.use("/stock", stock);
 app.use("/invoices", invoices);
 app.use("/auth", auth);
 app.use("/coupons", coupons);
+app.use("/exports", exports);
 app.use("/wishlist", wishlist);
 app.use("/giftcards", giftcards);
 
