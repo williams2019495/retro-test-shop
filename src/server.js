@@ -9,6 +9,7 @@ import { stock } from "./routes/stock.js";
 import { invoices } from "./routes/invoices.js";
 import { auth } from "./routes/auth.js";
 import { coupons } from "./routes/coupons.js";
+import { giftcards } from "./routes/giftcards.js";
 
 const app = express();
 app.use(express.json());
@@ -24,6 +25,7 @@ app.use("/stock", stock);
 app.use("/invoices", invoices);
 app.use("/auth", auth);
 app.use("/coupons", coupons);
+app.use("/giftcards", giftcards);
 
 const port = Number(process.env.PORT ?? 3000);
 app.listen(port, () => console.log(`shop listening on ${port}`));
