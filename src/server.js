@@ -17,6 +17,7 @@ import { reset } from "./routes/reset.js";
 import { exports } from "./routes/exports.js";
 import { wishlist } from "./routes/wishlist.js";
 import { giftcards } from "./routes/giftcards.js";
+import { shippingWebhook } from "./routes/shipping-webhook.js";
 
 const app = express();
 app.use(express.json());
@@ -40,6 +41,7 @@ app.use("/reset", reset);
 app.use("/exports", exports);
 app.use("/wishlist", wishlist);
 app.use("/giftcards", giftcards);
+app.use("/webhooks/shipping", shippingWebhook);
 
 const port = Number(process.env.PORT ?? 3000);
 app.listen(port, () => console.log(`shop listening on ${port}`));
